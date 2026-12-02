@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/raushan8514/Leetcode_DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0704-binary-search](https://github.com/raushan8514/Leetcode_DSA/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
 | ------- |
@@ -13,4 +14,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/raushan8514/Leetcode_DSA/tree/master/0128-longest-consecutive-sequence) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/raushan8514/Leetcode_DSA/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
