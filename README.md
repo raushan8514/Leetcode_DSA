@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/raushan8514/Leetcode_DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/raushan8514/Leetcode_DSA/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/raushan8514/Leetcode_DSA/tree/master/0035-search-insert-position) |
 | [0128-longest-consecutive-sequence](https://github.com/raushan8514/Leetcode_DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0704-binary-search](https://github.com/raushan8514/Leetcode_DSA/tree/master/0704-binary-search) |
 ## Hash Table
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/raushan8514/Leetcode_DSA/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/raushan8514/Leetcode_DSA/tree/master/0704-binary-search) |
 ## Two Pointers
 |  |
