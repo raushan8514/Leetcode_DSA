@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/raushan8514/Leetcode_DSA/tree/master/0021-merge-two-sorted-lists) |
+| [0050-powx-n](https://github.com/raushan8514/Leetcode_DSA/tree/master/0050-powx-n) |
 ## Sorting
 |  |
 | ------- |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/raushan8514/Leetcode_DSA/tree/master/0043-multiply-strings) |
+| [0050-powx-n](https://github.com/raushan8514/Leetcode_DSA/tree/master/0050-powx-n) |
 ## Simulation
 |  |
 | ------- |
