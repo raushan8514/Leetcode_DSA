@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/raushan8514/Leetcode_DSA/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/raushan8514/Leetcode_DSA/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/raushan8514/Leetcode_DSA/tree/master/0050-powx-n) |
 ## Simulation
@@ -139,4 +140,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/raushan8514/Leetcode_DSA/tree/master/0059-spiral-matrix-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0029-divide-two-integers](https://github.com/raushan8514/Leetcode_DSA/tree/master/0029-divide-two-integers) |
 <!---LeetCode Topics End-->
