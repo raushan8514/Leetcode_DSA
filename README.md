@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/raushan8514/Leetcode_DSA/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/raushan8514/Leetcode_DSA/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/raushan8514/Leetcode_DSA/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/raushan8514/Leetcode_DSA/tree/master/0051-n-queens) |
 | [0059-spiral-matrix-ii](https://github.com/raushan8514/Leetcode_DSA/tree/master/0059-spiral-matrix-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/raushan8514/Leetcode_DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/raushan8514/Leetcode_DSA/tree/master/0128-longest-consecutive-sequence) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/raushan8514/Leetcode_DSA/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/raushan8514/Leetcode_DSA/tree/master/0051-n-queens) |
 ## Stack
 |  |
 | ------- |
@@ -153,4 +155,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/raushan8514/Leetcode_DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/raushan8514/Leetcode_DSA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
