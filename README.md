@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/raushan8514/Leetcode_DSA/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/raushan8514/Leetcode_DSA/tree/master/0058-length-of-last-word) |
 | [0071-simplify-path](https://github.com/raushan8514/Leetcode_DSA/tree/master/0071-simplify-path) |
+| [0072-edit-distance](https://github.com/raushan8514/Leetcode_DSA/tree/master/0072-edit-distance) |
 ## String Matching
 |  |
 | ------- |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/raushan8514/Leetcode_DSA/tree/master/0042-trapping-rain-water) |
+| [0072-edit-distance](https://github.com/raushan8514/Leetcode_DSA/tree/master/0072-edit-distance) |
 ## Monotonic Stack
 |  |
 | ------- |
