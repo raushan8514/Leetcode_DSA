@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/raushan8514/Leetcode_DSA/tree/master/0035-search-insert-position) |
 | [0037-sudoku-solver](https://github.com/raushan8514/Leetcode_DSA/tree/master/0037-sudoku-solver) |
 | [0042-trapping-rain-water](https://github.com/raushan8514/Leetcode_DSA/tree/master/0042-trapping-rain-water) |
+| [0046-permutations](https://github.com/raushan8514/Leetcode_DSA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/raushan8514/Leetcode_DSA/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/raushan8514/Leetcode_DSA/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/raushan8514/Leetcode_DSA/tree/master/0049-group-anagrams) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/raushan8514/Leetcode_DSA/tree/master/0037-sudoku-solver) |
+| [0046-permutations](https://github.com/raushan8514/Leetcode_DSA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/raushan8514/Leetcode_DSA/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/raushan8514/Leetcode_DSA/tree/master/0051-n-queens) |
 ## Stack
