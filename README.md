@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/raushan8514/Leetcode_DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0485-max-consecutive-ones](https://github.com/raushan8514/Leetcode_DSA/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/raushan8514/Leetcode_DSA/tree/master/0704-binary-search) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/raushan8514/Leetcode_DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -181,4 +182,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/raushan8514/Leetcode_DSA/tree/master/0037-sudoku-solver) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/raushan8514/Leetcode_DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
