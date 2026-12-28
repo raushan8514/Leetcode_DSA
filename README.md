@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/raushan8514/Leetcode_DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/raushan8514/Leetcode_DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0485-max-consecutive-ones](https://github.com/raushan8514/Leetcode_DSA/tree/master/0485-max-consecutive-ones) |
+| [0486-predict-the-winner](https://github.com/raushan8514/Leetcode_DSA/tree/master/0486-predict-the-winner) |
 | [0704-binary-search](https://github.com/raushan8514/Leetcode_DSA/tree/master/0704-binary-search) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/raushan8514/Leetcode_DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/raushan8514/Leetcode_DSA/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/raushan8514/Leetcode_DSA/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/raushan8514/Leetcode_DSA/tree/master/0050-powx-n) |
+| [0486-predict-the-winner](https://github.com/raushan8514/Leetcode_DSA/tree/master/0486-predict-the-winner) |
 ## Sorting
 |  |
 | ------- |
@@ -142,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/raushan8514/Leetcode_DSA/tree/master/0042-trapping-rain-water) |
 | [0072-edit-distance](https://github.com/raushan8514/Leetcode_DSA/tree/master/0072-edit-distance) |
+| [0486-predict-the-winner](https://github.com/raushan8514/Leetcode_DSA/tree/master/0486-predict-the-winner) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -153,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/raushan8514/Leetcode_DSA/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/raushan8514/Leetcode_DSA/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/raushan8514/Leetcode_DSA/tree/master/0050-powx-n) |
+| [0486-predict-the-winner](https://github.com/raushan8514/Leetcode_DSA/tree/master/0486-predict-the-winner) |
 ## Simulation
 |  |
 | ------- |
@@ -186,4 +190,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/raushan8514/Leetcode_DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Minimax
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/raushan8514/Leetcode_DSA/tree/master/0486-predict-the-winner) |
+## Game Theory
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/raushan8514/Leetcode_DSA/tree/master/0486-predict-the-winner) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/raushan8514/Leetcode_DSA/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
