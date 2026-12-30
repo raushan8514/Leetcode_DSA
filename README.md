@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/raushan8514/Leetcode_DSA/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/raushan8514/Leetcode_DSA/tree/master/0486-predict-the-winner) |
 | [0704-binary-search](https://github.com/raushan8514/Leetcode_DSA/tree/master/0704-binary-search) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/raushan8514/Leetcode_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/raushan8514/Leetcode_DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/raushan8514/Leetcode_DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/raushan8514/Leetcode_DSA/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/raushan8514/Leetcode_DSA/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/raushan8514/Leetcode_DSA/tree/master/0128-longest-consecutive-sequence) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/raushan8514/Leetcode_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Union-Find
 |  |
 | ------- |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/raushan8514/Leetcode_DSA/tree/master/0058-length-of-last-word) |
 | [0071-simplify-path](https://github.com/raushan8514/Leetcode_DSA/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/raushan8514/Leetcode_DSA/tree/master/0072-edit-distance) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/raushan8514/Leetcode_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String Matching
 |  |
 | ------- |
@@ -218,4 +221,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/raushan8514/Leetcode_DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/raushan8514/Leetcode_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
