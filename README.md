@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/raushan8514/Leetcode_DSA/tree/master/0704-binary-search) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/raushan8514/Leetcode_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/raushan8514/Leetcode_DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+| [3731-find-missing-elements](https://github.com/raushan8514/Leetcode_DSA/tree/master/3731-find-missing-elements) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/raushan8514/Leetcode_DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/raushan8514/Leetcode_DSA/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/raushan8514/Leetcode_DSA/tree/master/0128-longest-consecutive-sequence) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/raushan8514/Leetcode_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3731-find-missing-elements](https://github.com/raushan8514/Leetcode_DSA/tree/master/3731-find-missing-elements) |
 ## Union-Find
 |  |
 | ------- |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/raushan8514/Leetcode_DSA/tree/master/0016-3sum-closest) |
 | [0047-permutations-ii](https://github.com/raushan8514/Leetcode_DSA/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/raushan8514/Leetcode_DSA/tree/master/0049-group-anagrams) |
+| [3731-find-missing-elements](https://github.com/raushan8514/Leetcode_DSA/tree/master/3731-find-missing-elements) |
 ## Backtracking
 |  |
 | ------- |
